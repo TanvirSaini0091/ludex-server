@@ -8,5 +8,6 @@ router.use(requireAuth);
 router.get('/library', steamController.getLibrary);
 router.get('/recent', steamController.getRecentGames);
 router.get('/achievements/:appid', steamController.getAchievements);
+router.get('/friends', steamController.getFriends);
 
 module.exports = router;
